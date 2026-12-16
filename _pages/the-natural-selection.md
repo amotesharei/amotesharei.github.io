@@ -5,7 +5,7 @@ title: The Natural Selection
 description:
 nav: false
 _styles: >
-  .series-meta { font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.6; margin: -0.5rem 0 4rem; }
+  .series-meta { font-family: 'EB Garamond', 'Latin Modern', serif !important; font-style: italic; font-size: 1.1rem; letter-spacing: 0.02em; opacity: 0.7; margin: -0.5rem 0 4rem; }
   .plate { display: flex; flex-direction: column; margin: 0 0 6rem; }
   .plate.center { align-items: center; }
   .plate.left { align-items: flex-start; }
@@ -16,13 +16,13 @@ _styles: >
   .diptych .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
   .diptych img { display: block; width: 100%; height: auto; }
   .post-title { font-size: 1.6rem !important; letter-spacing: 0.14em; text-transform: uppercase; }
-  .plate figcaption, .diptych figcaption { margin-top: 0.6rem; font-family: 'EB Garamond', 'Latin Modern', serif !important; font-style: italic; font-size: 1.05rem; letter-spacing: 0.06em; text-transform: lowercase; opacity: 0.7; }
+  .plate figcaption, .diptych figcaption { margin-top: 0.7rem; font-size: 0.72rem; letter-spacing: 0.25em; opacity: 0.55; }
   .diptych figcaption { text-align: center; }
   .series-back { margin: 2rem 0 4rem; font-size: 0.85rem; letter-spacing: 0.08em; }
   @media (max-width: 575px) { .plate.narrow img { max-width: 100%; } .diptych .pair { gap: 0.6rem; } .plate, .diptych { margin-bottom: 3.5rem; } }
 ---
 
-<div class="series-meta">Eight photographs</div>
+<div class="series-meta">eight photographs</div>
 
 <figure class="plate center">
   <img src="{{ '/assets/img/photography/the-natural-selection/01.jpg' | relative_url }}" width="2576" height="1717" alt="The Natural Selection, I" loading="lazy" data-zoomable>

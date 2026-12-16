@@ -5,30 +5,28 @@ title: teaching
 description:
 nav: true
 nav_order: 3
+_styles: >
+  .talk-line { display: block; padding-left: 1.5rem; }
 ---
 
 ## primary instructor
 
-**Engineering Ethics** (PHIL 325), University of South Carolina <br>
-Summer 2026, Fall 2026, Summer 2027
+**Engineering Ethics**, University of South Carolina
+<span class="talk-line">Summer 2026, Fall 2026, Summer 2027</span>
 
-**Communicating Moral Issues**, University of South Carolina <br>
-Spring 2027
+**Communicating Moral Issues**, University of South Carolina
+<span class="talk-line">Spring 2027</span>
 
 ## teaching assistant
 
-**Engineering Ethics**, University of South Carolina <br>
-Fall 2023, Fall 2024, Spring 2025, Fall 2025
+**Engineering Ethics**, University of South Carolina
+<span class="talk-line">Fall 2023, Fall 2024, Spring 2025, Fall 2025</span>
 
-**Communicating Moral Issues**, University of South Carolina <br>
-Spring 2024, Spring 2026
+**Communicating Moral Issues**, University of South Carolina
+<span class="talk-line">Spring 2024, Spring 2026</span>
 
-**Philosophy of Science II**, Sharif University of Technology <br>
-Spring 2022
+**Philosophy of Science II**, Sharif University of Technology
+<span class="talk-line">Spring 2022</span>
 
-**An Introduction to the Philosophy of Science**, Sharif University of Technology <br>
-Fall 2021
-
-## curriculum development
-
-With Michael Stoeltzner and Jeff Turner, I developed AI-related case studies and integrated them into the Engineering Ethics course (PHIL 325) at the University of South Carolina (2023).
+**An Introduction to the Philosophy of Science**, Sharif University of Technology
+<span class="talk-line">Fall 2021</span>
