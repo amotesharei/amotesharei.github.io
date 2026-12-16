@@ -61,13 +61,3 @@ My work has appeared or is forthcoming in _Philosophy of Science_ and the _Europ
   </div>
   <div class="poem-cite">— rumi · trans. r. a. nicholson</div>
 </div>
-    <div class="bayt"><span>شاد باش ای عشق خوش سودای ما</span><span>ای طبیب جمله علت های ما</span></div>
-    <div class="bayt"><span>ای دوای نخوت و ناموس ما</span><span>ای تو افلاطون و جالینوس ما</span></div>
-  </div>
-  <div class="poem-en" lang="en">
-    <p>Whatever I say to explain and describe love,<br>when I come to love itself, I am ashamed of it.</p>
-    <p>Be glad, O Love, our sweet madness,<br>O physician of all our ills,</p>
-    <p>O cure for our pride and our vanity,<br>O you, our Plato and our Galen.</p>
-  </div>
-  <div class="poem-cite">— rumi</div>
-</div>
