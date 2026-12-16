@@ -37,11 +37,11 @@ latest_posts:
   .poem-fa { display: grid; grid-template-columns: max-content max-content; column-gap: 2.2rem; justify-content: center; direction: rtl;
     font-family: 'Noto Nastaliq Urdu', serif !important; font-size: 1.05rem; line-height: 2.5; }
   .poem-fa .bayt { display: contents; }
-  .poem-fa .bayt span { text-align: justify; text-align-last: justify; }
+  .poem-fa .bayt span { text-align: center; }
   .poem-en { font-family: 'Cormorant Garamond', 'EB Garamond', serif !important; font-style: italic; font-size: 1.35rem; line-height: 1.5; margin-top: 1.4rem; opacity: 0.9; }
   .poem-en p { margin: 0 0 0.9rem; }
   .poem-cite { margin-top: 0.6rem; font-size: 0.8rem; letter-spacing: 0.14em; opacity: 0.6; }
-  @media (max-width: 575px) { .poem-fa { grid-template-columns: max-content; } .poem-fa .bayt span { text-align: center; text-align-last: center; } }
+  @media (max-width: 575px) { .poem-fa { grid-template-columns: max-content; } .poem-fa .bayt span { text-align: center; } }
 </style>
 
 I am a PhD candidate in philosophy at the University of South Carolina, working at the intersection of philosophy of science and philosophy of machine learning. My dissertation, _Scientific Realism and the Epistemology of Computational Modeling_, takes up the scientific realism debate in light of computational modeling, especially machine learning. I am supervised by Michael Stoeltzner.
