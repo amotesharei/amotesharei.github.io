@@ -2,33 +2,29 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: PhD student in Philosophy · University of South Carolina
 
 profile:
   align: right
-  image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
+  # image: prof_pic.jpg # add your photo as assets/img/prof_pic.jpg, then remove the "#" at the start of this line
+  image_circular: false
   more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+    <p>Department of Philosophy</p>
+    <p>University of South Carolina</p>
+    <p>Columbia, SC</p>
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+selected_papers: false
+social: true
 
 announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  enabled: false
 
 latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  enabled: false
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+I am a PhD student in philosophy at the University of South Carolina, working at the intersection of philosophy of science and philosophy of machine learning. My dissertation, _Scientific Realism and the Epistemology of Computational Modeling_, takes up the scientific realism debate in light of computational modeling, especially machine learning. I am supervised by Michael Stoeltzner.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+Before coming to South Carolina, I studied philosophy of science at Sharif University of Technology. Before that, I studied visual arts at the University of Tehran and electrical engineering at Amirkabir University of Technology, where my undergraduate thesis used artificial neural networks.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+My work has appeared or is forthcoming in _Philosophy of Science_ and the _European Journal for Philosophy of Science_. See [research](/research/) for papers and [cv](/cv/) for more.

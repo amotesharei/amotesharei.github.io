@@ -2,14 +2,33 @@
 layout: page
 permalink: /teaching/
 title: teaching
-description: Course materials, schedules, and resources for classes taught.
+description:
 nav: true
-nav_order: 6
-calendar: true
+nav_order: 3
 ---
 
-This page displays a collection of courses with detailed schedules, materials, and resources. You can organize your courses by years, terms, or topics.
+## Primary instructor
 
-{% include calendar.liquid calendar_id='test@gmail.com' timezone='Asia/Shanghai' %}
+**Engineering Ethics** (PHIL 325), University of South Carolina <br>
+Summer 2026, Fall 2026, Summer 2027
 
-{% include courses.liquid %}
+**Communicating Moral Issues**, University of South Carolina <br>
+Spring 2027
+
+## Teaching assistant
+
+**Engineering Ethics**, University of South Carolina <br>
+Fall 2023, Fall 2024, Spring 2025, Fall 2025
+
+**Communicating Moral Issues**, University of South Carolina <br>
+Spring 2024, Spring 2026
+
+**Philosophy of Science II**, Sharif University of Technology <br>
+Spring 2022
+
+**An Introduction to the Philosophy of Science**, Sharif University of Technology <br>
+Fall 2021
+
+## Curriculum development
+
+With Michael Stoeltzner and Jeff Turner, I developed AI-related case studies and integrated them into the Engineering Ethics course (PHIL 325) at the University of South Carolina (2023).
