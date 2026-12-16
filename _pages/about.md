@@ -19,6 +19,11 @@ latest_posts:
   enabled: false
 ---
 
+<style>
+  .profile { width: 40%; }
+  @media (min-width: 576px) { .profile { width: 22%; } }
+</style>
+
 I am a PhD student in philosophy at the University of South Carolina, working at the intersection of philosophy of science and philosophy of machine learning. My dissertation, _Scientific Realism and the Epistemology of Computational Modeling_, takes up the scientific realism debate in light of computational modeling, especially machine learning. I am supervised by Michael Stoeltzner.
 
 Before coming to South Carolina, I studied philosophy of science at Sharif University of Technology. Before that, I studied visual arts at the University of Tehran and electrical engineering at Amirkabir University of Technology, where my undergraduate thesis used artificial neural networks.
