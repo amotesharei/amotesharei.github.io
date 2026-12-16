@@ -21,7 +21,7 @@ _styles: >
 
 <div class="series-list">
   <a class="series-card" href="{{ '/photography/portraits-of-trees/' | relative_url }}">
-    <img src="{{ '/assets/img/photography/portraits-of-trees/08.jpg' | relative_url }}" alt="Portraits of Trees" loading="lazy">
+    <img src="{{ '/assets/img/photography/portraits-of-trees/03.jpg' | relative_url }}" alt="Portraits of Trees" loading="lazy">
     <div class="series-title">Portraits of Trees</div>
     <div class="series-count">11 photographs</div>
   </a>
