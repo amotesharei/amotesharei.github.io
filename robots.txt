@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://amotesharei.github.io/sitemap.xml
