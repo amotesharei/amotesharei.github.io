@@ -10,7 +10,8 @@ _styles: >
   .series-card { display: block; text-decoration: none !important; color: inherit !important; }
   .series-card img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; transition: opacity 0.3s ease; }
   .series-card:hover img { opacity: 0.8; }
-  .series-card .series-title { margin-top: 0.75rem; font-size: 1.05rem; letter-spacing: 0.04em; }
+  .series-card .series-title { margin-top: 0.75rem; font-size: 0.95rem; letter-spacing: 0.12em; text-transform: uppercase; }
+  .series-card .series-count { margin-top: 0.15rem; }
   .series-card .series-count { font-size: 0.8rem; opacity: 0.6; letter-spacing: 0.08em; text-transform: uppercase; }
 ---
 

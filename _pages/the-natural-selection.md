@@ -15,7 +15,8 @@ _styles: >
   .diptych { margin: 0 0 6rem; }
   .diptych .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
   .diptych img { display: block; width: 100%; height: auto; }
-  .plate figcaption, .diptych figcaption { margin-top: 0.7rem; font-size: 0.72rem; letter-spacing: 0.25em; opacity: 0.55; }
+  .post-title { font-size: 1.6rem !important; letter-spacing: 0.14em; text-transform: uppercase; }
+  .plate figcaption, .diptych figcaption { margin-top: 0.6rem; font-family: 'EB Garamond', 'Latin Modern', serif !important; font-style: italic; font-size: 1.05rem; letter-spacing: 0.06em; text-transform: lowercase; opacity: 0.7; }
   .diptych figcaption { text-align: center; }
   .series-back { margin: 2rem 0 4rem; font-size: 0.85rem; letter-spacing: 0.08em; }
   @media (max-width: 575px) { .plate.narrow img { max-width: 100%; } .diptych .pair { gap: 0.6rem; } .plate, .diptych { margin-bottom: 3.5rem; } }
