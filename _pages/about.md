@@ -6,7 +6,7 @@ subtitle: PhD student in Philosophy · University of South Carolina
 
 profile:
   align: right
-  # image: prof_pic.jpg # add your photo as assets/img/prof_pic.jpg, then remove the "#" at the start of this line
+  image: prof_pic.jpg
   image_circular: false
   more_info: >
     <p>Department of Philosophy</p>
