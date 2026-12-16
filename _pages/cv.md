@@ -5,6 +5,7 @@ title: cv
 description:
 nav: true
 nav_order: 4
+nav_separator_after: true
 ---
 
 <p><a href="{{ '/assets/pdf/Motesharei_CV.pdf' | relative_url }}" target="_blank" rel="noopener">Download CV (PDF)</a></p>

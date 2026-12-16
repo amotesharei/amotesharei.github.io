@@ -24,42 +24,42 @@ _styles: >
 <div class="series-meta">Eight photographs</div>
 
 <figure class="plate center">
-  <img src="{{ '/assets/img/photography/the-natural-selection/01.jpg' | relative_url }}" width="2000" height="1333" alt="The Natural Selection, I" loading="lazy" data-zoomable>
+  <img src="{{ '/assets/img/photography/the-natural-selection/01.jpg' | relative_url }}" width="2576" height="1717" alt="The Natural Selection, I" loading="lazy" data-zoomable>
   <figcaption>I</figcaption>
 </figure>
 
 <figure class="plate right narrow">
-  <img src="{{ '/assets/img/photography/the-natural-selection/02.jpg' | relative_url }}" width="2000" height="1333" alt="The Natural Selection, II" loading="lazy" data-zoomable>
+  <img src="{{ '/assets/img/photography/the-natural-selection/02.jpg' | relative_url }}" width="2576" height="1717" alt="The Natural Selection, II" loading="lazy" data-zoomable>
   <figcaption>II</figcaption>
 </figure>
 
 <figure class="plate left narrow">
-  <img src="{{ '/assets/img/photography/the-natural-selection/03.jpg' | relative_url }}" width="2000" height="1333" alt="The Natural Selection, III" loading="lazy" data-zoomable>
+  <img src="{{ '/assets/img/photography/the-natural-selection/03.jpg' | relative_url }}" width="2576" height="1717" alt="The Natural Selection, III" loading="lazy" data-zoomable>
   <figcaption>III</figcaption>
 </figure>
 
 <figure class="plate center">
-  <img src="{{ '/assets/img/photography/the-natural-selection/04.jpg' | relative_url }}" width="2000" height="1333" alt="The Natural Selection, IV" loading="lazy" data-zoomable>
+  <img src="{{ '/assets/img/photography/the-natural-selection/04.jpg' | relative_url }}" width="2576" height="1717" alt="The Natural Selection, IV" loading="lazy" data-zoomable>
   <figcaption>IV</figcaption>
 </figure>
 
 <figure class="plate center">
-  <img src="{{ '/assets/img/photography/the-natural-selection/05.jpg' | relative_url }}" width="1333" height="2000" alt="The Natural Selection, V" loading="lazy" data-zoomable>
+  <img src="{{ '/assets/img/photography/the-natural-selection/05.jpg' | relative_url }}" width="1717" height="2576" alt="The Natural Selection, V" loading="lazy" data-zoomable>
   <figcaption>V</figcaption>
 </figure>
 
 <figure class="plate center">
-  <img src="{{ '/assets/img/photography/the-natural-selection/06.jpg' | relative_url }}" width="2000" height="1333" alt="The Natural Selection, VI" loading="lazy" data-zoomable>
+  <img src="{{ '/assets/img/photography/the-natural-selection/06.jpg' | relative_url }}" width="2576" height="1717" alt="The Natural Selection, VI" loading="lazy" data-zoomable>
   <figcaption>VI</figcaption>
 </figure>
 
 <figure class="plate right narrow">
-  <img src="{{ '/assets/img/photography/the-natural-selection/07.jpg' | relative_url }}" width="2000" height="1333" alt="The Natural Selection, VII" loading="lazy" data-zoomable>
+  <img src="{{ '/assets/img/photography/the-natural-selection/07.jpg' | relative_url }}" width="2576" height="1717" alt="The Natural Selection, VII" loading="lazy" data-zoomable>
   <figcaption>VII</figcaption>
 </figure>
 
 <figure class="plate left narrow">
-  <img src="{{ '/assets/img/photography/the-natural-selection/08.jpg' | relative_url }}" width="1333" height="2000" alt="The Natural Selection, VIII" loading="lazy" data-zoomable>
+  <img src="{{ '/assets/img/photography/the-natural-selection/08.jpg' | relative_url }}" width="1717" height="2576" alt="The Natural Selection, VIII" loading="lazy" data-zoomable>
   <figcaption>VIII</figcaption>
 </figure>
 

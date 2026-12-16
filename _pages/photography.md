@@ -4,7 +4,7 @@ permalink: /photography/
 title: photography
 description:
 nav: true
-nav_order: 5
+nav_order: 6
 _styles: >
   .series-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 2.5rem; margin-top: 1rem; }
   .series-card { display: block; text-decoration: none !important; color: inherit !important; }
@@ -26,7 +26,7 @@ _styles: >
     <div class="series-count">11 photographs</div>
   </a>
   <a class="series-card" href="{{ '/photography/the-natural-selection/' | relative_url }}">
-    <img src="{{ '/assets/img/photography/the-natural-selection/05.jpg' | relative_url }}" alt="The Natural Selection" loading="lazy">
+    <img src="{{ '/assets/img/photography/the-natural-selection/04.jpg' | relative_url }}" alt="The Natural Selection" loading="lazy">
     <div class="series-title">The Natural Selection</div>
     <div class="series-count">8 photographs</div>
   </a>

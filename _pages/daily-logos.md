@@ -4,7 +4,7 @@ permalink: /daily-logos/
 title: daily logos
 description:
 nav: true
-nav_order: 6
+nav_order: 5
 _styles: >
   .logos-list { list-style: none; padding: 0; }
   .logos-list li { margin-bottom: 1.5rem; }

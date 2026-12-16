@@ -24,53 +24,53 @@ _styles: >
 <div class="series-meta">Eleven photographs</div>
 
 <figure class="plate center">
-  <img src="{{ '/assets/img/photography/portraits-of-trees/01.jpg' | relative_url }}" width="1333" height="2000" alt="Portraits of Trees, I" loading="lazy" data-zoomable>
+  <img src="{{ '/assets/img/photography/portraits-of-trees/01.jpg' | relative_url }}" width="1717" height="2576" alt="Portraits of Trees, I" loading="lazy" data-zoomable>
   <figcaption>I</figcaption>
 </figure>
 
 <figure class="diptych">
   <div class="pair">
-    <img src="{{ '/assets/img/photography/portraits-of-trees/02.jpg' | relative_url }}" width="1333" height="2000" alt="Portraits of Trees, II" loading="lazy" data-zoomable>
-    <img src="{{ '/assets/img/photography/portraits-of-trees/03.jpg' | relative_url }}" width="1333" height="2000" alt="Portraits of Trees, III" loading="lazy" data-zoomable>
+    <img src="{{ '/assets/img/photography/portraits-of-trees/02.jpg' | relative_url }}" width="1717" height="2576" alt="Portraits of Trees, II" loading="lazy" data-zoomable>
+    <img src="{{ '/assets/img/photography/portraits-of-trees/03.jpg' | relative_url }}" width="1717" height="2576" alt="Portraits of Trees, III" loading="lazy" data-zoomable>
   </div>
   <figcaption>II &nbsp;·&nbsp; III</figcaption>
 </figure>
 
 <figure class="plate right narrow">
-  <img src="{{ '/assets/img/photography/portraits-of-trees/04.jpg' | relative_url }}" width="1333" height="2000" alt="Portraits of Trees, IV" loading="lazy" data-zoomable>
+  <img src="{{ '/assets/img/photography/portraits-of-trees/04.jpg' | relative_url }}" width="1717" height="2576" alt="Portraits of Trees, IV" loading="lazy" data-zoomable>
   <figcaption>IV</figcaption>
 </figure>
 
 <figure class="plate left narrow">
-  <img src="{{ '/assets/img/photography/portraits-of-trees/05.jpg' | relative_url }}" width="1333" height="2000" alt="Portraits of Trees, V" loading="lazy" data-zoomable>
+  <img src="{{ '/assets/img/photography/portraits-of-trees/05.jpg' | relative_url }}" width="1717" height="2576" alt="Portraits of Trees, V" loading="lazy" data-zoomable>
   <figcaption>V</figcaption>
 </figure>
 
 <figure class="diptych">
   <div class="pair">
-    <img src="{{ '/assets/img/photography/portraits-of-trees/06.jpg' | relative_url }}" width="1333" height="2000" alt="Portraits of Trees, VI" loading="lazy" data-zoomable>
-    <img src="{{ '/assets/img/photography/portraits-of-trees/07.jpg' | relative_url }}" width="1333" height="2000" alt="Portraits of Trees, VII" loading="lazy" data-zoomable>
+    <img src="{{ '/assets/img/photography/portraits-of-trees/06.jpg' | relative_url }}" width="1717" height="2576" alt="Portraits of Trees, VI" loading="lazy" data-zoomable>
+    <img src="{{ '/assets/img/photography/portraits-of-trees/07.jpg' | relative_url }}" width="1717" height="2576" alt="Portraits of Trees, VII" loading="lazy" data-zoomable>
   </div>
   <figcaption>VI &nbsp;·&nbsp; VII</figcaption>
 </figure>
 
 <figure class="plate center">
-  <img src="{{ '/assets/img/photography/portraits-of-trees/08.jpg' | relative_url }}" width="1333" height="2000" alt="Portraits of Trees, VIII" loading="lazy" data-zoomable>
+  <img src="{{ '/assets/img/photography/portraits-of-trees/08.jpg' | relative_url }}" width="1717" height="2576" alt="Portraits of Trees, VIII" loading="lazy" data-zoomable>
   <figcaption>VIII</figcaption>
 </figure>
 
 <figure class="plate right narrow">
-  <img src="{{ '/assets/img/photography/portraits-of-trees/09.jpg' | relative_url }}" width="1600" height="2000" alt="Portraits of Trees, IX" loading="lazy" data-zoomable>
+  <img src="{{ '/assets/img/photography/portraits-of-trees/09.jpg' | relative_url }}" width="2061" height="2576" alt="Portraits of Trees, IX" loading="lazy" data-zoomable>
   <figcaption>IX</figcaption>
 </figure>
 
 <figure class="plate left narrow">
-  <img src="{{ '/assets/img/photography/portraits-of-trees/10.jpg' | relative_url }}" width="1333" height="2000" alt="Portraits of Trees, X" loading="lazy" data-zoomable>
+  <img src="{{ '/assets/img/photography/portraits-of-trees/10.jpg' | relative_url }}" width="1717" height="2576" alt="Portraits of Trees, X" loading="lazy" data-zoomable>
   <figcaption>X</figcaption>
 </figure>
 
 <figure class="plate center">
-  <img src="{{ '/assets/img/photography/portraits-of-trees/11.jpg' | relative_url }}" width="1600" height="2000" alt="Portraits of Trees, XI" loading="lazy" data-zoomable>
+  <img src="{{ '/assets/img/photography/portraits-of-trees/11.jpg' | relative_url }}" width="2061" height="2576" alt="Portraits of Trees, XI" loading="lazy" data-zoomable>
   <figcaption>XI</figcaption>
 </figure>
 
