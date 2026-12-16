@@ -44,15 +44,9 @@ latest_posts:
   @media (max-width: 575px) { .poem-fa { grid-template-columns: max-content; } .poem-fa .bayt span { text-align: center; } }
 </style>
 
-I'm Amir Motesharei, a PhD candidate in Philosophy at the University of South Carolina. I work in philosophy of science, with a focus on scientific realism and on the use of computational models, especially machine learning models, in science. My areas of competence include models and modeling in science and philosophy of physics.
+I'm Amir Motesharei, a PhD candidate in Philosophy at the University of South Carolina. I work in philosophy of science, mainly on scientific realism and on the role of computational models, especially machine learning models, in science.
 
-Before coming to South Carolina, I earned an M.S. in Philosophy of Science at Sharif University of Technology, an M.A. in Visual Arts at the University of Tehran, and a B.S. in Electrical Engineering at Amirkabir University of Technology, where my thesis used artificial neural networks.
-
-My dissertation, _Scientific Realism and the Epistemology of Computational Modeling_, takes up the realism debate in light of computational modeling. It is supervised by Michael Stoeltzner, with Michael Dickson and Agnes Bolinska on my committee.
-
-In "Exploration Before Representation" (_Philosophy of Science_, forthcoming), I argue that machine learning models in science often function primarily as exploratory tools rather than as representations. In "Good Senses and Bad Lots" (_European Journal for Philosophy of Science_, forthcoming), I argue that Stanford's problem of unconceived alternatives supports a responsibilist virtue of alternative theorizing, which complements Duhem's good sense. Other work, currently under review, addresses Leibniz and Newton on gravitational force, the logic of enabling and its relation to grounding, and conceptual change in the medical classification of autism. See [research](/research/) for details.
-
-In 2026, my team received the Best Auditing Team Award in the MindRL Hub Cognitive Modeling Challenge, and I received a SPARC Graduate Research Grant for a project on AI-assisted scientific discovery. I teach Engineering Ethics at USC, and I founded _Philosophy Unplugged!_, an interview series with professors in our department.
+My dissertation, _Scientific Realism and the Epistemology of Computational Modeling_, is supervised by Michael Stoeltzner. My work has appeared or is forthcoming in _Philosophy of Science_ and the _European Journal for Philosophy of Science_. Before philosophy of science, I studied visual arts and electrical engineering.
 
 The best way to reach me is by email: moteshaa [at] email [dot] sc [dot] edu.
 
@@ -65,5 +59,5 @@ The best way to reach me is by email: moteshaa [at] email [dot] sc [dot] edu.
     <p>Hail, our sweet-thoughted Love,<br>thou that art the physician of all our ills,</p>
     <p>The remedy of our pride and vainglory,<br>our Plato and our Galen!</p>
   </div>
-  <div class="poem-cite">Rumi [trans. R. A. Nicholson]</div>
+  <div class="poem-cite">— Rumi (trans. r. a. nicholson)</div>
 </div>
