@@ -33,13 +33,15 @@ latest_posts:
     src: url("{{ '/assets/fonts/noto-nastaliq-urdu/noto-nastaliq-urdu-arabic-400-normal.woff2' | relative_url }}") format('woff2'), url("{{ '/assets/fonts/noto-nastaliq-urdu/noto-nastaliq-urdu-arabic-400-normal.woff' | relative_url }}") format('woff'); }
   @font-face { font-family: 'Cormorant Garamond'; font-style: italic; font-weight: 400; font-display: swap;
     src: url("{{ '/assets/fonts/cormorant-garamond/cormorant-garamond-latin-400-italic.woff2' | relative_url }}") format('woff2'), url("{{ '/assets/fonts/cormorant-garamond/cormorant-garamond-latin-400-italic.woff' | relative_url }}") format('woff'); }
-  .poem { clear: both; text-align: center; margin: 3.5rem auto 1rem; max-width: 640px; }
+  .poem { clear: both; text-align: center; margin: 3.5rem auto 1rem; max-width: 560px; }
   .poem-fa { font-family: 'Noto Nastaliq Urdu', serif !important; font-size: 1.3rem; line-height: 2.6; direction: rtl; }
-  .poem-fa .bayt { display: flex; justify-content: center; gap: 2.5rem; }
+  .poem-fa .bayt { display: grid; grid-template-columns: 1fr 1fr; column-gap: 2.5rem; }
+  .poem-fa .bayt span:first-child { text-align: left; }
+  .poem-fa .bayt span:last-child { text-align: right; }
   .poem-en { font-family: 'Cormorant Garamond', 'EB Garamond', serif !important; font-style: italic; font-size: 1.25rem; line-height: 1.5; margin-top: 1.6rem; opacity: 0.9; }
   .poem-en p { margin: 0 0 0.9rem; }
   .poem-cite { margin-top: 0.6rem; font-size: 0.8rem; letter-spacing: 0.14em; opacity: 0.6; }
-  @media (max-width: 575px) { .poem-fa .bayt { flex-direction: column; gap: 0; } .poem-fa .bayt + .bayt { margin-top: 0.8rem; } }
+  @media (max-width: 575px) { .poem-fa .bayt { grid-template-columns: 1fr; } .poem-fa .bayt span { text-align: center !important; } .poem-fa .bayt + .bayt { margin-top: 0.8rem; } }
 </style>
 
 I am a PhD candidate in philosophy at the University of South Carolina, working at the intersection of philosophy of science and philosophy of machine learning. My dissertation, _Scientific Realism and the Epistemology of Computational Modeling_, takes up the scientific realism debate in light of computational modeling, especially machine learning. I am supervised by Michael Stoeltzner.
