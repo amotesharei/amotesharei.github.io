@@ -8,10 +8,6 @@ profile:
   align: right
   image: prof_pic.jpg
   image_circular: false
-  more_info: >
-    <p>Department of Philosophy</p>
-    <p>University of South Carolina</p>
-    <p>Columbia, SC</p>
 
 selected_papers: false
 social: true
