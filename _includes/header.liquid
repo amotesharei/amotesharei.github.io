@@ -1,6 +1,26 @@
-{% comment %} Local override of al_folio_core 1.0.15 _includes/header.liquid. Only change: the nav_separator_after divider below. {% endcomment %}
+{% comment %} Local override of al_folio_core 1.0.15 _includes/header.liquid. Site changes: the <style> block (Latin Modern font, menu dots) and the nav_separator_after divider. {% endcomment %}
 <style>
+  /* Font: Latin Modern (LaTeX default), self-hosted in assets/fonts/latin-modern */
+  @font-face { font-family: 'Latin Modern'; font-style: normal; font-weight: normal; font-display: swap;
+    src: url("{{ '/assets/fonts/latin-modern/LM-regular.woff2' | relative_url }}") format('woff2'), url("{{ '/assets/fonts/latin-modern/LM-regular.woff' | relative_url }}") format('woff'); }
+  @font-face { font-family: 'Latin Modern'; font-style: italic; font-weight: normal; font-display: swap;
+    src: url("{{ '/assets/fonts/latin-modern/LM-italic.woff2' | relative_url }}") format('woff2'), url("{{ '/assets/fonts/latin-modern/LM-italic.woff' | relative_url }}") format('woff'); }
+  @font-face { font-family: 'Latin Modern'; font-style: normal; font-weight: bold; font-display: swap;
+    src: url("{{ '/assets/fonts/latin-modern/LM-bold.woff2' | relative_url }}") format('woff2'), url("{{ '/assets/fonts/latin-modern/LM-bold.woff' | relative_url }}") format('woff'); }
+  @font-face { font-family: 'Latin Modern'; font-style: italic; font-weight: bold; font-display: swap;
+    src: url("{{ '/assets/fonts/latin-modern/LM-bold-italic.woff2' | relative_url }}") format('woff2'), url("{{ '/assets/fonts/latin-modern/LM-bold-italic.woff' | relative_url }}") format('woff'); }
+  body, h1, h2, h3, h4, h5, h6, .navbar, .nav-link, button, input, figcaption {
+    font-family: 'Latin Modern', 'Computer Modern Serif', Georgia, serif !important;
+  }
+  body { font-weight: 400 !important; font-size: 1.07rem; }
+
+  /* Menu: dots between items, divider after the item marked nav_separator_after */
   .nav-separator .nav-link { opacity: 0.45; pointer-events: none; padding-left: 0.2rem !important; padding-right: 0.2rem !important; }
+  @media (min-width: 576px) {
+    .navbar-menu-list > li.nav-item { display: flex; align-items: center; }
+    .navbar-menu-list > li.nav-item + li.nav-item:not(.nav-separator)::before { content: "\00B7"; opacity: 0.45; }
+    .navbar-menu-list > li.nav-separator + li.nav-item::before { content: none; }
+  }
   @media (max-width: 575px) { .nav-separator { display: none; } }
 </style>
 <header>

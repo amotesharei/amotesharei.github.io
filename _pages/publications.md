@@ -9,18 +9,18 @@ nav_order: 1
 
 My research is in philosophy of science, with a focus on what machine learning and other computational models contribute to scientific knowledge, and on what that means for the scientific realism debate.
 
-## Dissertation
+## dissertation
 
 _Scientific Realism and the Epistemology of Computational Modeling_ <br>
 Advisor: Michael Stoeltzner. Committee: Michael Dickson, Agnes Bolinska.
 
-## Publications
+## publications
 
 <div class="publications">
 {% bibliography --query @*[status=published] %}
 </div>
 
-## Under review
+## under review
 
 <div class="publications">
 {% bibliography --query @*[status=review] %}
