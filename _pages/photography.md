@@ -25,4 +25,9 @@ _styles: >
     <div class="series-title">Portraits of Trees</div>
     <div class="series-count">11 photographs</div>
   </a>
+  <a class="series-card" href="{{ '/photography/the-natural-selection/' | relative_url }}">
+    <img src="{{ '/assets/img/photography/the-natural-selection/08.jpg' | relative_url }}" alt="The Natural Selection" loading="lazy">
+    <div class="series-title">The Natural Selection</div>
+    <div class="series-count">8 photographs</div>
+  </a>
 </div>
