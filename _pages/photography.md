@@ -6,30 +6,23 @@ description:
 nav: true
 nav_order: 5
 _styles: >
-  .photo-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1rem; }
-  .photo-grid figure { margin: 0; }
-  .photo-grid img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 4px; cursor: zoom-in; }
+  .series-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 2.5rem; margin-top: 1rem; }
+  .series-card { display: block; text-decoration: none !important; color: inherit !important; }
+  .series-card img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; transition: opacity 0.3s ease; }
+  .series-card:hover img { opacity: 0.8; }
+  .series-card .series-title { margin-top: 0.75rem; font-size: 1.05rem; letter-spacing: 0.04em; }
+  .series-card .series-count { font-size: 0.8rem; opacity: 0.6; letter-spacing: 0.08em; text-transform: uppercase; }
 ---
 
 <!--
-  To add photos: upload .jpg or .png files into the folder assets/img/photography/
-  They appear here automatically, sorted by file name. Click a photo to see it full size.
+  Each series is one card below, linking to its own page in _pages/.
+  To add a series: copy a card, change the link, cover image and title.
 -->
 
-{% assign photos = site.static_files | where_exp: "f", "f.path contains '/assets/img/photography/'" | sort: "path" %}
-
-{% assign shown = 0 %}
-<div class="photo-grid">
-{% for f in photos %}
-  {% assign ext = f.extname | downcase %}
-  {% if ext == '.jpg' or ext == '.jpeg' or ext == '.png' %}
-    {% assign rel = f.path | remove_first: '/' %}
-    {% include figure.liquid path=rel sizes="(min-width: 576px) 33vw, 95vw" zoomable=true avoid_scaling=true alt=f.basename %}
-    {% assign shown = shown | plus: 1 %}
-  {% endif %}
-{% endfor %}
+<div class="series-list">
+  <a class="series-card" href="{{ '/photography/portraits-of-trees/' | relative_url }}">
+    <img src="{{ '/assets/img/photography/portraits-of-trees/08.jpg' | relative_url }}" alt="Portraits of Trees" loading="lazy">
+    <div class="series-title">Portraits of Trees</div>
+    <div class="series-count">11 photographs</div>
+  </a>
 </div>
-
-{% if shown == 0 %}
-<p>Photos coming soon.</p>
-{% endif %}
