@@ -19,7 +19,9 @@
   @media (min-width: 576px) {
     .navbar-menu-list > li.nav-item { display: flex; align-items: center; }
     .navbar-menu-list > li.nav-item + li.nav-item:not(.nav-separator)::before { content: "\00B7"; opacity: 0.45; }
-    .navbar-menu-list > li.nav-separator + li.nav-item::before { content: none; }
+    .navbar-menu-list > li.nav-item.nav-separator + li.nav-item:not(.nav-separator)::before { content: none; }
+    .navbar .nav-link { font-size: 0.95rem; padding-left: 0.35rem !important; padding-right: 0.35rem !important; }
+    .navbar-menu-list { flex-wrap: nowrap; }
   }
   @media (max-width: 575px) { .nav-separator { display: none; } }
 </style>
