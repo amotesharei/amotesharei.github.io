@@ -73,9 +73,11 @@ The best way to reach me is by email: moteshaa [at] email [dot] sc [dot] edu.
 
 <div class="social"><div class="contact-icons">{% social_links %}</div></div>
 <script>
-  document.querySelectorAll(".social .contact-icons [title]").forEach(function (el) {
-    if (el.tagName === "A") el.setAttribute("aria-label", el.getAttribute("title"));
-    el.removeAttribute("title");
+  var names = { "mailto:": "Email", "scholar.google": "Google Scholar", "orcid.org": "ORCID", "github.com": "GitHub", "linkedin.com": "LinkedIn", ".pdf": "CV" };
+  document.querySelectorAll(".social .contact-icons [title]").forEach(function (el) { el.removeAttribute("title"); });
+  document.querySelectorAll(".social .contact-icons a").forEach(function (a) {
+    var href = a.getAttribute("href") || "";
+    Object.keys(names).forEach(function (k) { if (href.indexOf(k) !== -1) a.setAttribute("aria-label", names[k]); });
   });
 </script>
 
