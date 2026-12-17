@@ -34,6 +34,7 @@ latest_posts:
 
   .post .clearfix > p em, .poem-fa, .poem-fa span { color: var(--global-theme-color) !important; }
   .poem-en .name { color: var(--global-theme-color) !important; }
+  .poem-cite a { color: inherit !important; }
   .post .clearfix > p .hl { color: var(--global-theme-color); }
   .post-title .font-weight-bold { color: var(--global-theme-color); }
   .post-header { margin-bottom: 2.2rem !important; }
@@ -97,7 +98,7 @@ The best way to reach me is by email: moteshaa [at] email [dot] sc [dot] edu.
     <div class="bayt"><span>ای دوای نخوت و ناموس ما</span><span>ای تو افلاطون و جالینوس ما</span></div>
   </div>
   <div class="poem-en" lang="en">
-    <p>Hail, our sweet-thoughted Love,<br>thou that art the physician of all our ills,</p>
+    <p>Hail, our sweet-thoughted <a class="name" href="https://en.wikipedia.org/wiki/Ishq" target="_blank" rel="noopener">Love</a>,<br>thou that art the physician of all our ills,</p>
     <p>The remedy of our pride and vainglory,<br>our <a class="name" href="https://plato.stanford.edu/entries/plato/" target="_blank" rel="noopener">Plato</a> and our <a class="name" href="https://plato.stanford.edu/entries/galen/" target="_blank" rel="noopener">Galen</a>!</p>
   </div>
   <div class="poem-cite">— <a href="https://en.wikipedia.org/wiki/Rumi" target="_blank" rel="noopener">Rumi</a> (trans. r. a. nicholson)</div>
