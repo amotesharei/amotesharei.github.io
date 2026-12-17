@@ -20,10 +20,10 @@
   :root { --global-theme-color: #c8502f; --global-hover-color: #c8502f; }
 
   /* Menu: dots between items, divider after the item marked nav_separator_after */
-  .nav-separator .nav-link { opacity: 0.45; pointer-events: none; padding-left: 0.2rem !important; padding-right: 0.2rem !important; }
+  .nav-separator .nav-link { color: var(--global-text-color) !important; opacity: 0.65; pointer-events: none; padding-left: 0.2rem !important; padding-right: 0.2rem !important; }
   @media (min-width: 576px) {
     .navbar-menu-list > li.nav-item { display: flex; align-items: center; }
-    .navbar-menu-list > li.nav-item + li.nav-item:not(.nav-separator)::before { content: "\00B7"; color: var(--global-text-color); }
+    .navbar-menu-list > li.nav-item + li.nav-item:not(.nav-separator)::before { content: "\00B7"; color: var(--global-text-color); opacity: 0.65; }
     .navbar-menu-list > li.nav-item.nav-separator + li.nav-item:not(.nav-separator)::before { content: none; }
     .navbar .nav-link { font-size: 1.05rem; padding-left: 0.2rem !important; padding-right: 0.2rem !important; }
     .navbar-menu-list { flex-wrap: nowrap; }

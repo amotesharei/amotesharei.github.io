@@ -33,6 +33,8 @@ latest_posts:
   .profile figure { margin-bottom: 0 !important; }
 
   .post .clearfix > p em, .poem-fa, .poem-fa span { color: var(--global-theme-color) !important; }
+  .poem-fa span.name { color: var(--global-text-color) !important; }
+  .poem-en .name { color: var(--global-theme-color) !important; }
   .post .clearfix > p .hl { color: var(--global-theme-color); }
   .post-title .font-weight-bold { color: var(--global-theme-color); }
   .post-header { margin-bottom: 2.2rem !important; }
@@ -93,11 +95,11 @@ The best way to reach me is by email: moteshaa [at] email [dot] sc [dot] edu.
 <div class="poem">
   <div class="poem-fa" dir="rtl" lang="fa">
     <div class="bayt"><span>شاد باش ای عشق خوش سودای ما</span><span>ای طبیب جمله علت های ما</span></div>
-    <div class="bayt"><span>ای دوای نخوت و ناموس ما</span><span>ای تو افلاطون و جالینوس ما</span></div>
+    <div class="bayt"><span>ای دوای نخوت و ناموس ما</span><span>ای تو <span class="name">افلاطون</span> و <span class="name">جالینوس</span> ما</span></div>
   </div>
   <div class="poem-en" lang="en">
     <p>Hail, our sweet-thoughted Love,<br>thou that art the physician of all our ills,</p>
-    <p>The remedy of our pride and vainglory,<br>our Plato and our Galen!</p>
+    <p>The remedy of our pride and vainglory,<br>our <span class="name">Plato</span> and our <span class="name">Galen</span>!</p>
   </div>
   <div class="poem-cite">— Rumi (trans. r. a. nicholson)</div>
 </div>
