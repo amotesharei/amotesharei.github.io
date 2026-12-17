@@ -33,8 +33,9 @@ latest_posts:
   .profile figure { margin-bottom: 0 !important; }
 
   .post .clearfix > p em, .poem-fa, .poem-fa span { color: var(--global-theme-color) !important; }
-  .post-title .font-weight-bold { color: var(--global-theme-color); }
-  .social { clear: both; text-align: center; margin-top: 2.5rem; }
+  .post .clearfix > p .hl { color: var(--global-theme-color); }
+  .home-rule { clear: both; width: 340px; max-width: 80%; margin: 3rem auto 1.5rem; border: 0; border-top: 1px solid rgba(128, 128, 128, 0.55); }
+  .social { clear: both; text-align: center; }
   .social .contact-icons a { position: relative; display: inline-block; }
   .social .contact-icons a::after { position: absolute; left: 50%; top: calc(100% + 6px); transform: translateX(-50%); white-space: nowrap;
     font-family: 'Latin Modern', serif; font-size: 0.75rem; letter-spacing: 0.02em; padding: 0.15rem 0.5rem; border-radius: 3px;
@@ -56,7 +57,7 @@ latest_posts:
     src: url("{{ '/assets/fonts/cormorant-garamond/cormorant-garamond-latin-400-normal.woff2' | relative_url }}") format('woff2'), url("{{ '/assets/fonts/cormorant-garamond/cormorant-garamond-latin-400-normal.woff' | relative_url }}") format('woff'); }
   @font-face { font-family: 'Cormorant Garamond'; font-style: italic; font-weight: 400; font-display: swap;
     src: url("{{ '/assets/fonts/cormorant-garamond/cormorant-garamond-latin-400-italic.woff2' | relative_url }}") format('woff2'), url("{{ '/assets/fonts/cormorant-garamond/cormorant-garamond-latin-400-italic.woff' | relative_url }}") format('woff'); }
-  .poem { clear: both; width: fit-content; max-width: 100%; margin: 3rem auto 1rem; padding-top: 1.5rem; border-top: 1px solid rgba(128, 128, 128, 0.55); text-align: center; }
+  .poem { clear: both; width: fit-content; max-width: 100%; margin: 0 auto 1rem; text-align: center; }
   .poem-fa { display: grid; grid-template-columns: max-content max-content; column-gap: 2.2rem; justify-content: center; direction: rtl;
     font-family: 'Noto Nastaliq Urdu', serif !important; font-size: 0.92rem; line-height: 2.4; }
   .poem-fa .bayt { display: contents; }
@@ -67,13 +68,15 @@ latest_posts:
   @media (max-width: 575px) { .poem-fa { grid-template-columns: max-content; } .poem-fa .bayt span { text-align: center; } }
 </style>
 
-I'm Amir Motesharei, a PhD candidate in Philosophy at the University of South Carolina. I work in philosophy of science, mainly on scientific realism and on the role of computational models, especially machine learning models, in science.
+I'm Amir Motesharei, a PhD candidate in Philosophy at the University of South Carolina. I work in <span class="hl">philosophy of science</span>, mainly on <span class="hl">scientific realism</span> and on the role of computational models, especially <span class="hl">machine learning models</span>, in science.
 
 My dissertation, _Scientific Realism and the Epistemology of Computational Modeling_, takes up the scientific realism debate in light of computational modeling, with a focus on machine learning models in science. It is supervised by Michael Stoeltzner. My work has appeared or is forthcoming in _Philosophy of Science_ and the _European Journal for Philosophy of Science_.
 
 Before coming to South Carolina, I earned an M.S. in Philosophy of Science at Sharif University of Technology. Earlier, I earned an M.A. in Visual Arts at the University of Tehran and a B.S. in Electrical Engineering at Amirkabir University of Technology. For my engineering thesis, I designed an artificial neural network.
 
 The best way to reach me is by email: moteshaa [at] email [dot] sc [dot] edu.
+
+<hr class="home-rule">
 
 <div class="social"><div class="contact-icons">{% social_links %}</div></div>
 <script>
@@ -84,6 +87,8 @@ The best way to reach me is by email: moteshaa [at] email [dot] sc [dot] edu.
     Object.keys(names).forEach(function (k) { if (href.indexOf(k) !== -1) a.setAttribute("aria-label", names[k]); });
   });
 </script>
+
+<hr class="home-rule">
 
 <div class="poem">
   <div class="poem-fa" dir="rtl" lang="fa">
