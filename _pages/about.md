@@ -23,14 +23,26 @@ latest_posts:
 
 <style>
   .profile { width: 40%; }
-  .profile .more-info { font-family: 'Latin Modern', serif !important; font-style: italic; font-size: 0.8rem; opacity: 0.6; text-align: center; margin-top: 0.3rem !important; }
+  .profile .more-info { font-family: 'Latin Modern', serif !important; font-style: italic; font-size: 0.8rem; opacity: 0.85; text-align: center; margin-top: 0.3rem !important; }
   .post .clearfix > p { font-size: 1.16rem; line-height: 1.6; }
   .profile img { border-radius: 4px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35), 0 2px 8px rgba(0, 0, 0, 0.2) !important; }
   html[data-theme="dark"] .profile img { box-shadow: 0 8px 32px rgba(255, 255, 255, 0.14), 0 0 2px rgba(255, 255, 255, 0.25) !important; }
   @media (min-width: 576px) { .profile { width: 25%; } }
   .profile figure { margin-bottom: 0 !important; }
 
+  .post .clearfix > p em, .profile .more-info, .poem-en { color: var(--global-theme-color); }
   .social { clear: both; text-align: center; margin-top: 2.5rem; }
+  .social .contact-icons a { position: relative; display: inline-block; }
+  .social .contact-icons a::after { position: absolute; left: 50%; top: calc(100% + 6px); transform: translateX(-50%); white-space: nowrap;
+    font-family: 'Latin Modern', serif; font-size: 0.75rem; letter-spacing: 0.02em; padding: 0.15rem 0.5rem; border-radius: 3px;
+    background: var(--global-text-color); color: var(--global-bg-color); opacity: 0; pointer-events: none; transition: opacity 0.15s ease; }
+  .social .contact-icons a:hover::after, .social .contact-icons a:focus-visible::after { opacity: 1; }
+  .social .contact-icons a[href^="mailto:"]::after { content: "Email"; }
+  .social .contact-icons a[href*="scholar.google"]::after { content: "Google Scholar"; }
+  .social .contact-icons a[href*="orcid.org"]::after { content: "ORCID"; }
+  .social .contact-icons a[href*="github.com"]::after { content: "GitHub"; }
+  .social .contact-icons a[href*="linkedin.com"]::after { content: "LinkedIn"; }
+  .social .contact-icons a[href$=".pdf"]::after { content: "CV"; }
   .social .contact-icons { font-size: 1.9rem !important; }
   .social .contact-icons a { margin: 0 0.35rem; }
   .social .contact-icons a img { width: 1.6rem !important; height: 1.6rem !important; }
@@ -44,7 +56,7 @@ latest_posts:
     font-family: 'Noto Nastaliq Urdu', serif !important; font-size: 0.92rem; line-height: 2.4; }
   .poem-fa .bayt { display: contents; }
   .poem-fa .bayt span { text-align: center; }
-  .poem-en { font-family: 'Cormorant Garamond', 'EB Garamond', serif !important; font-style: italic; font-size: 1.05rem; line-height: 1.45; margin-top: 1.2rem; opacity: 0.9; }
+  .poem-en { font-family: 'Cormorant Garamond', 'EB Garamond', serif !important; font-style: italic; font-size: 1.05rem; line-height: 1.45; margin-top: 1.2rem; }
   .poem-en p { margin: 0 0 0.9rem; }
   .poem-cite { margin-top: 0.6rem; font-size: 0.85rem; letter-spacing: 0.04em; opacity: 0.6; }
   @media (max-width: 575px) { .poem-fa { grid-template-columns: max-content; } .poem-fa .bayt span { text-align: center; } }
