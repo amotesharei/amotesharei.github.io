@@ -9,7 +9,7 @@ profile:
   image: prof_pic.jpg
   image_circular: false
   more_info: >
-    <p>Sequoia National Park</p>
+    <p>@ Sequoia National Park</p>
 
 selected_papers: false
 social: false
@@ -52,9 +52,9 @@ latest_posts:
 
 I'm Amir Motesharei, a PhD candidate in Philosophy at the University of South Carolina. I work in philosophy of science, mainly on scientific realism and on the role of computational models, especially machine learning models, in science.
 
-My dissertation takes up the scientific realism debate in light of computational modeling, and is supervised by Michael Stoeltzner. My work has appeared or is forthcoming in _Philosophy of Science_ and the _European Journal for Philosophy of Science_.
+My dissertation, _Scientific Realism and the Epistemology of Computational Modeling_, takes up the scientific realism debate in light of computational modeling, with a focus on machine learning models in science. It is supervised by Michael Stoeltzner. My work has appeared or is forthcoming in _Philosophy of Science_ and the _European Journal for Philosophy of Science_.
 
-Before coming to South Carolina, I earned an M.S. in Philosophy of Science at Sharif University of Technology. Before that, I earned an M.A. in Visual Arts at the University of Tehran and a B.S. in Electrical Engineering at Amirkabir University of Technology, where, for my thesis, I designed an artificial neural network to find the maximum efficiency point of solar panels.
+Before coming to South Carolina, I earned an M.S. in Philosophy of Science at Sharif University of Technology. Earlier, I earned an M.A. in Visual Arts at the University of Tehran and a B.S. in Electrical Engineering at Amirkabir University of Technology. For my engineering thesis, I designed an artificial neural network.
 
 The best way to reach me is by email: moteshaa [at] email [dot] sc [dot] edu.
 
