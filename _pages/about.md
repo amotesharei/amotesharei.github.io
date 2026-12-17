@@ -8,9 +8,11 @@ profile:
   align: right
   image: prof_pic.jpg
   image_circular: false
+  more_info: >
+    <p>Sequoia National Park</p>
 
 selected_papers: false
-social: true
+social: false
 
 announcements:
   enabled: false
@@ -21,11 +23,13 @@ latest_posts:
 
 <style>
   .profile { width: 40%; }
+  .profile .more-info { font-family: 'Latin Modern', serif !important; font-style: italic; font-size: 0.8rem; opacity: 0.6; text-align: center; margin-top: 0.6rem; }
   .post .clearfix > p { font-size: 1.16rem; line-height: 1.6; }
   .profile img { border-radius: 4px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35), 0 2px 8px rgba(0, 0, 0, 0.2) !important; }
   html[data-theme="dark"] .profile img { box-shadow: 0 8px 32px rgba(255, 255, 255, 0.14), 0 0 2px rgba(255, 255, 255, 0.25) !important; }
   @media (min-width: 576px) { .profile { width: 22%; } }
 
+  .social { clear: both; text-align: center; margin-top: 2.5rem; }
   .social .contact-icons { font-size: 1.9rem !important; }
   .social .contact-icons a { margin: 0 0.35rem; }
   .social .contact-icons a img { width: 1.6rem !important; height: 1.6rem !important; }
@@ -34,7 +38,7 @@ latest_posts:
     src: url("{{ '/assets/fonts/noto-nastaliq-urdu/noto-nastaliq-urdu-arabic-400-normal.woff2' | relative_url }}") format('woff2'), url("{{ '/assets/fonts/noto-nastaliq-urdu/noto-nastaliq-urdu-arabic-400-normal.woff' | relative_url }}") format('woff'); }
   @font-face { font-family: 'Cormorant Garamond'; font-style: italic; font-weight: 400; font-display: swap;
     src: url("{{ '/assets/fonts/cormorant-garamond/cormorant-garamond-latin-400-italic.woff2' | relative_url }}") format('woff2'), url("{{ '/assets/fonts/cormorant-garamond/cormorant-garamond-latin-400-italic.woff' | relative_url }}") format('woff'); }
-  .poem { clear: both; width: fit-content; max-width: 100%; margin: 4.5rem auto 1.5rem; padding: 1.5rem 0 1.3rem; border-top: 1px solid rgba(128, 128, 128, 0.55); border-bottom: 1px solid rgba(128, 128, 128, 0.55); text-align: center; }
+  .poem { clear: both; width: fit-content; max-width: 100%; margin: 3rem auto 1rem; padding-top: 1.5rem; border-top: 1px solid rgba(128, 128, 128, 0.55); text-align: center; }
   .poem-fa { display: grid; grid-template-columns: max-content max-content; column-gap: 2.2rem; justify-content: center; direction: rtl;
     font-family: 'Noto Nastaliq Urdu', serif !important; font-size: 0.92rem; line-height: 2.4; }
   .poem-fa .bayt { display: contents; }
@@ -47,9 +51,13 @@ latest_posts:
 
 I'm Amir Motesharei, a PhD candidate in Philosophy at the University of South Carolina. I work in philosophy of science, mainly on scientific realism and on the role of computational models, especially machine learning models, in science.
 
-My dissertation, _Scientific Realism and the Epistemology of Computational Modeling_, is supervised by Michael Stoeltzner. My work has appeared or is forthcoming in _Philosophy of Science_ and the _European Journal for Philosophy of Science_. Before philosophy of science, I studied visual arts and electrical engineering.
+My dissertation, _Scientific Realism and the Epistemology of Computational Modeling_, is supervised by Michael Stoeltzner. My work has appeared or is forthcoming in _Philosophy of Science_ and the _European Journal for Philosophy of Science_.
+
+Before coming to South Carolina, I earned an M.S. in Philosophy of Science at Sharif University of Technology. Before that, I studied visual arts at the University of Tehran and earned a B.S. in Electrical Engineering at Amirkabir University of Technology, where my undergraduate thesis used artificial neural networks.
 
 The best way to reach me is by email: moteshaa [at] email [dot] sc [dot] edu.
+
+<div class="social"><div class="contact-icons">{% social_links %}</div></div>
 
 <div class="poem">
   <div class="poem-fa" dir="rtl" lang="fa">
