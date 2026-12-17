@@ -2,8 +2,8 @@
 # Each key is a platform name understood by the jekyll-socials plugin.
 
 email: moteshaa@email.sc.edu # your email address
-# scholar_userid: XXXXXXXXXXXX # Google Scholar ID: the part after "user=" in your profile address; remove the "#" to show the icon
+scholar_userid: EJKin9oAAAAJ # Google Scholar ID (the part after "user=" in your profile address)
 orcid_id: 0000-0002-8475-1615 # your ORCID ID
-linkedin_username: amirmotesharei # your LinkedIn user name
 github_username: amotesharei # your GitHub user name
+linkedin_username: amirmotesharei # your LinkedIn user name
 cv_pdf: /assets/pdf/Motesharei_CV.pdf # path to your CV PDF file
