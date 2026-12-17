@@ -21,6 +21,7 @@ latest_posts:
 
 <style>
   .profile { width: 40%; }
+  .post .clearfix > p { font-size: 1.16rem; line-height: 1.6; }
   .profile img { border-radius: 4px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35), 0 2px 8px rgba(0, 0, 0, 0.2) !important; }
   html[data-theme="dark"] .profile img { box-shadow: 0 8px 32px rgba(255, 255, 255, 0.14), 0 0 2px rgba(255, 255, 255, 0.25) !important; }
   @media (min-width: 576px) { .profile { width: 22%; } }
