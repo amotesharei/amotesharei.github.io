@@ -23,14 +23,15 @@ latest_posts:
 
 <style>
   .profile { width: 40%; }
-  .profile .more-info { font-family: 'Latin Modern', serif !important; font-style: italic; font-size: 0.8rem; opacity: 0.85; text-align: center; margin-top: 0.3rem !important; }
+  .profile .more-info { font-family: 'Latin Modern', serif !important; font-style: italic; font-size: 0.8rem; opacity: 0.6; text-align: center; margin-top: 0.3rem !important; }
   .post .clearfix > p { font-size: 1.16rem; line-height: 1.6; }
   .profile img { border-radius: 4px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35), 0 2px 8px rgba(0, 0, 0, 0.2) !important; }
   html[data-theme="dark"] .profile img { box-shadow: 0 8px 32px rgba(255, 255, 255, 0.14), 0 0 2px rgba(255, 255, 255, 0.25) !important; }
   @media (min-width: 576px) { .profile { width: 25%; } }
   .profile figure { margin-bottom: 0 !important; }
 
-  .post .clearfix > p em, .profile .more-info, .profile .more-info p, .poem-en, .poem-en p { color: var(--global-theme-color) !important; }
+  .post .clearfix > p em, .poem-en, .poem-en p { color: var(--global-theme-color) !important; }
+  .post-title .font-weight-bold { color: var(--global-theme-color); }
   .social { clear: both; text-align: center; margin-top: 2.5rem; }
   .social .contact-icons a { position: relative; display: inline-block; }
   .social .contact-icons a::after { position: absolute; left: 50%; top: calc(100% + 6px); transform: translateX(-50%); white-space: nowrap;
@@ -71,6 +72,12 @@ Before coming to South Carolina, I earned an M.S. in Philosophy of Science at Sh
 The best way to reach me is by email: moteshaa [at] email [dot] sc [dot] edu.
 
 <div class="social"><div class="contact-icons">{% social_links %}</div></div>
+<script>
+  document.querySelectorAll(".social .contact-icons [title]").forEach(function (el) {
+    if (el.tagName === "A") el.setAttribute("aria-label", el.getAttribute("title"));
+    el.removeAttribute("title");
+  });
+</script>
 
 <div class="poem">
   <div class="poem-fa" dir="rtl" lang="fa">
