@@ -2,14 +2,12 @@
 layout: about
 title: about
 permalink: /
-subtitle: PhD Candidate in Philosophy · University of South Carolina
+subtitle: Philosopher of Science · University of South Carolina
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false
-  more_info: >
-    <p>@ Sequoia National Park</p>
 
 selected_papers: false
 social: false
@@ -23,14 +21,18 @@ latest_posts:
 
 <style>
   .profile { width: 40%; }
-  .profile .more-info { font-family: 'Latin Modern', serif !important; font-style: italic; font-size: 0.8rem; opacity: 0.6; text-align: center; margin-top: 0.3rem !important; }
+  .profile figure { position: relative; }
+  .profile figure::after { content: "@ Sequoia National Park"; position: absolute; left: 0; right: 0; bottom: 0; padding: 0.45rem 0.5rem;
+    background: rgba(0, 0, 0, 0.45); color: #fff; font-family: 'Latin Modern', serif; font-style: italic; font-size: 0.8rem; text-align: center;
+    border-radius: 0 0 4px 4px; opacity: 0; transition: opacity 0.25s ease; pointer-events: none; }
+  .profile figure:hover::after { opacity: 1; }
   .post .clearfix > p { font-size: 1.16rem; line-height: 1.6; }
   .profile img { border-radius: 4px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35), 0 2px 8px rgba(0, 0, 0, 0.2) !important; }
   html[data-theme="dark"] .profile img { box-shadow: 0 8px 32px rgba(255, 255, 255, 0.14), 0 0 2px rgba(255, 255, 255, 0.25) !important; }
   @media (min-width: 576px) { .profile { width: 25%; } }
   .profile figure { margin-bottom: 0 !important; }
 
-  .post .clearfix > p em, .poem-en, .poem-en p { color: var(--global-theme-color) !important; }
+  .post .clearfix > p em, .poem-fa { color: var(--global-theme-color) !important; }
   .post-title .font-weight-bold { color: var(--global-theme-color); }
   .social { clear: both; text-align: center; margin-top: 2.5rem; }
   .social .contact-icons a { position: relative; display: inline-block; }
@@ -50,6 +52,8 @@ latest_posts:
 
   @font-face { font-family: 'Noto Nastaliq Urdu'; font-style: normal; font-weight: 400; font-display: swap;
     src: url("{{ '/assets/fonts/noto-nastaliq-urdu/noto-nastaliq-urdu-arabic-400-normal.woff2' | relative_url }}") format('woff2'), url("{{ '/assets/fonts/noto-nastaliq-urdu/noto-nastaliq-urdu-arabic-400-normal.woff' | relative_url }}") format('woff'); }
+  @font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 400; font-display: swap;
+    src: url("{{ '/assets/fonts/cormorant-garamond/cormorant-garamond-latin-400-normal.woff2' | relative_url }}") format('woff2'), url("{{ '/assets/fonts/cormorant-garamond/cormorant-garamond-latin-400-normal.woff' | relative_url }}") format('woff'); }
   @font-face { font-family: 'Cormorant Garamond'; font-style: italic; font-weight: 400; font-display: swap;
     src: url("{{ '/assets/fonts/cormorant-garamond/cormorant-garamond-latin-400-italic.woff2' | relative_url }}") format('woff2'), url("{{ '/assets/fonts/cormorant-garamond/cormorant-garamond-latin-400-italic.woff' | relative_url }}") format('woff'); }
   .poem { clear: both; width: fit-content; max-width: 100%; margin: 3rem auto 1rem; padding-top: 1.5rem; border-top: 1px solid rgba(128, 128, 128, 0.55); text-align: center; }
@@ -57,7 +61,7 @@ latest_posts:
     font-family: 'Noto Nastaliq Urdu', serif !important; font-size: 0.92rem; line-height: 2.4; }
   .poem-fa .bayt { display: contents; }
   .poem-fa .bayt span { text-align: center; }
-  .poem-en { font-family: 'Cormorant Garamond', 'EB Garamond', serif !important; font-style: italic; font-size: 1.05rem; line-height: 1.45; margin-top: 1.2rem; }
+  .poem-en { font-family: 'Cormorant Garamond', 'EB Garamond', serif !important; font-style: normal; font-size: 1.05rem; line-height: 1.45; margin-top: 1.2rem; }
   .poem-en p { margin: 0 0 0.9rem; }
   .poem-cite { margin-top: 0.6rem; font-size: 0.85rem; letter-spacing: 0.04em; opacity: 0.6; }
   @media (max-width: 575px) { .poem-fa { grid-template-columns: max-content; } .poem-fa .bayt span { text-align: center; } }
