@@ -34,8 +34,10 @@ latest_posts:
 
   .post .clearfix > p em, .poem-fa, .poem-fa span { color: var(--global-theme-color) !important; }
   .post .clearfix > p .hl { color: var(--global-theme-color); }
+  .post-title .font-weight-bold { color: var(--global-theme-color); }
+  .post-header { margin-bottom: 2.2rem !important; }
   .home-rule { clear: both; width: 340px; max-width: 80%; margin: 3rem auto 1.5rem; border: 0; border-top: 1px solid rgba(128, 128, 128, 0.55); }
-  .social { clear: both; text-align: center; }
+  .social { clear: both; text-align: center; margin-top: 2.5rem; }
   .social .contact-icons a { position: relative; display: inline-block; }
   .social .contact-icons a::after { position: absolute; left: 50%; top: calc(100% + 6px); transform: translateX(-50%); white-space: nowrap;
     font-family: 'Latin Modern', serif; font-size: 0.75rem; letter-spacing: 0.02em; padding: 0.15rem 0.5rem; border-radius: 3px;
@@ -75,8 +77,6 @@ My dissertation, _Scientific Realism and the Epistemology of Computational Model
 Before coming to South Carolina, I earned an M.S. in Philosophy of Science at Sharif University of Technology. Earlier, I earned an M.A. in Visual Arts at the University of Tehran and a B.S. in Electrical Engineering at Amirkabir University of Technology. For my engineering thesis, I designed an artificial neural network.
 
 The best way to reach me is by email: moteshaa [at] email [dot] sc [dot] edu.
-
-<hr class="home-rule">
 
 <div class="social"><div class="contact-icons">{% social_links %}</div></div>
 <script>
