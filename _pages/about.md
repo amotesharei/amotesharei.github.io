@@ -23,11 +23,12 @@ latest_posts:
 
 <style>
   .profile { width: 40%; }
-  .profile .more-info { font-family: 'Latin Modern', serif !important; font-style: italic; font-size: 0.8rem; opacity: 0.6; text-align: center; margin-top: 0.6rem; }
+  .profile .more-info { font-family: 'Latin Modern', serif !important; font-style: italic; font-size: 0.8rem; opacity: 0.6; text-align: center; margin-top: 0.3rem !important; }
   .post .clearfix > p { font-size: 1.16rem; line-height: 1.6; }
   .profile img { border-radius: 4px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35), 0 2px 8px rgba(0, 0, 0, 0.2) !important; }
   html[data-theme="dark"] .profile img { box-shadow: 0 8px 32px rgba(255, 255, 255, 0.14), 0 0 2px rgba(255, 255, 255, 0.25) !important; }
-  @media (min-width: 576px) { .profile { width: 22%; } }
+  @media (min-width: 576px) { .profile { width: 25%; } }
+  .profile figure { margin-bottom: 0 !important; }
 
   .social { clear: both; text-align: center; margin-top: 2.5rem; }
   .social .contact-icons { font-size: 1.9rem !important; }
@@ -51,9 +52,9 @@ latest_posts:
 
 I'm Amir Motesharei, a PhD candidate in Philosophy at the University of South Carolina. I work in philosophy of science, mainly on scientific realism and on the role of computational models, especially machine learning models, in science.
 
-My dissertation, _Scientific Realism and the Epistemology of Computational Modeling_, is supervised by Michael Stoeltzner. My work has appeared or is forthcoming in _Philosophy of Science_ and the _European Journal for Philosophy of Science_.
+My dissertation takes up the scientific realism debate in light of computational modeling, and is supervised by Michael Stoeltzner. My work has appeared or is forthcoming in _Philosophy of Science_ and the _European Journal for Philosophy of Science_.
 
-Before coming to South Carolina, I earned an M.S. in Philosophy of Science at Sharif University of Technology. Before that, I studied visual arts at the University of Tehran and earned a B.S. in Electrical Engineering at Amirkabir University of Technology, where my undergraduate thesis used artificial neural networks.
+Before coming to South Carolina, I earned an M.S. in Philosophy of Science at Sharif University of Technology. Before that, I earned an M.A. in Visual Arts at the University of Tehran and a B.S. in Electrical Engineering at Amirkabir University of Technology, where, for my thesis, I designed an artificial neural network to find the maximum efficiency point of solar panels.
 
 The best way to reach me is by email: moteshaa [at] email [dot] sc [dot] edu.
 
