@@ -21,7 +21,7 @@ latest_posts:
 
 <style>
   .profile { width: 40%; }
-  .profile figure { position: relative; }
+  .profile figure { position: relative; margin-top: 7px !important; }
   .profile figure::after { content: "@ Sequoia National Park"; position: absolute; left: 0; right: 0; bottom: 0; padding: 0.45rem 0.5rem;
     background: rgba(0, 0, 0, 0.45); color: #fff; font-family: 'Latin Modern', serif; font-style: italic; font-size: 0.8rem; text-align: center;
     border-radius: 0 0 4px 4px; opacity: 0; transition: opacity 0.25s ease; pointer-events: none; }
