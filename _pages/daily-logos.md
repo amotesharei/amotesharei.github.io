@@ -1,7 +1,7 @@
 ---
 layout: page
-permalink: /daily-logos/
-title: daily logos
+permalink: /philosolifing/
+title: philosolifing
 description:
 nav: true
 nav_order: 5
