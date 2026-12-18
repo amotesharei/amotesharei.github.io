@@ -27,6 +27,6 @@ _styles: >
 {% endfor %}
 </ul>
 {% else %}
-<p>Philosophy is not just my job; it's been my passion since I was 15. There is a Persian word called 'حکمت' rooted in Iran's long-standing philosophical tradition. 'Hekmat' calls for a comprehensive approach: philosophy is not just a technical field, but a way of living and seeing the world! I call it 'PhilosoLifing'! 
+<p>Philosophy is not just my job; it's been my passion since I was 15. But passion isn't the right word here. There is a Persian word called 'حکمت' rooted in Iran's long-standing philosophical tradition. 'Hekmat' calls for a comprehensive approach: philosophy is not just a technical field, but a way of living and seeing the world. I call it 'PhilosoLifing'! 
   I post some of my philosolifings here. </p>
 {% endif %}
