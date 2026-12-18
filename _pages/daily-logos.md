@@ -27,5 +27,5 @@ _styles: >
 {% endfor %}
 </ul>
 {% else %}
-<p>Coming soon.</p>
+<p>Philosophy is not just my job; it's been my passion since I was 15! There is an ancient Persian word called حکمت coming from the long-lasting philosophical tradition in Iran. Hekmat is a comprehensive approach: philosophy is not just a technical field, but a way of living and seeing the world! I call it 'PhilosoLifing'! I post some of my philosolifings here. </p>
 {% endif %}
