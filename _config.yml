@@ -8,7 +8,7 @@ middle_name:
 last_name: Motesharei
 contact_note:
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Amir Motesharei, PhD candidate in philosophy at the University of South Carolina. Philosophy of science, philosophy of machine learning, scientific realism.
+  Amir Motesharei is a philosopher of science and PhD candidate at the University of South Carolina, working on scientific realism and machine learning models in science.
 footer_text:
 keywords: philosophy of science, philosophy of machine learning, scientific realism, models and modeling, Amir Motesharei
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
@@ -108,7 +108,7 @@ max_width: 800px
 # see https://schema.org/docs/faq.html for more information
 serve_og_meta: true # Include Open Graph meta tags in the HTML head
 serve_schema_org: true # Include Schema.org in the HTML head
-og_image: # The site-wide (default for all links) Open Graph preview image
+og_image: /assets/img/prof_pic.jpg # The site-wide (default for all links) Open Graph preview image
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification
@@ -217,6 +217,8 @@ kramdown:
 include: ["_pages"]
 exclude:
   - AGENTS.md
+  - test/
+  - requirements.txt
   - al-folio-upgrade-report.md
   - bin/
   - CLAUDE.md
