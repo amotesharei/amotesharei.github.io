@@ -2,7 +2,7 @@
 layout: post
 title: "Beyond Aristotle: Avicenna's Active Intellect and the Path to the Soul's Immortality"
 date: 2026-12-20
-image: /assets/img/philosolifing/beyond-aristotle.jpg
+image: /assets/img/philosolifing/avicenna.jpg
 abstract: "How does Avicenna's concept of the active intellect inform his account of the soul's immortality and ultimate perfection? Starting from Aristotle's ambiguous account in <em>De Anima</em> III.5, I trace Avicenna's reinterpretation of the active intellect within his hierarchical metaphysics and show how the soul's connection to it determines its state in the afterlife."
 ---
 
