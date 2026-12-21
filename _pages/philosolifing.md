@@ -6,9 +6,21 @@ description:
 nav: true
 nav_order: 5
 _styles: >
-  .logos-list { list-style: none; padding: 0; margin-top: 2rem; }
-  .logos-list li { margin-bottom: 1.5rem; }
-  .logos-list .logos-date { font-size: 0.85rem; opacity: 0.7; }
+  .logos-list { list-style: none; padding: 0; margin-top: 2.5rem; }
+  .logos-item { padding: 1.6rem 0; border-top: 1px solid var(--global-divider-color); }
+  .logos-item:last-child { border-bottom: 1px solid var(--global-divider-color); }
+  .logos-title { font-size: 1.3rem; font-weight: 700; margin: 0; line-height: 1.3; }
+  .logos-title a { color: var(--global-text-color) !important; }
+  .logos-title a:hover { color: var(--global-theme-color) !important; text-decoration: none; }
+  .logos-subtitle { font-style: italic; margin: 0.2rem 0 1rem; opacity: 0.85; }
+  .logos-row { display: flex; gap: 1.3rem; align-items: flex-start; }
+  .logos-thumb { flex: 0 0 120px; }
+  .logos-thumb img { width: 120px; height: auto; display: block; border: 1px solid var(--global-divider-color);
+    box-shadow: 0 3px 10px rgba(0,0,0,0.12); }
+  .logos-abstract { flex: 1; margin: 0; font-size: 0.97rem; line-height: 1.6; }
+  .logos-links { margin-top: 0.6rem; font-size: 0.85rem; }
+  .logos-date { opacity: 0.6; }
+  @media (max-width: 575px) { .logos-thumb { flex-basis: 85px; } .logos-thumb img { width: 85px; } }
 ---
 
 <!--
@@ -22,10 +34,21 @@ _styles: >
 {% if site.posts.size > 0 %}
 <ul class="logos-list">
 {% for post in site.posts %}
-  <li>
-    <div class="logos-date">{{ post.date | date: "%B %-d, %Y" }}</div>
-    <a href="{{ post.url | relative_url }}"><strong>{{ post.title }}</strong></a>
-    {% if post.description %}<div>{{ post.description }}</div>{% endif %}
+  <li class="logos-item">
+    <h2 class="logos-title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+    {% if post.description %}<p class="logos-subtitle">{{ post.description }}</p>{% endif %}
+    <div class="logos-row">
+      {% if post.image %}
+      <a class="logos-thumb" href="{{ post.url | relative_url }}"><img src="{{ post.image | relative_url }}" alt="{{ post.title }}" loading="lazy"></a>
+      {% endif %}
+      <div>
+        {% if post.abstract %}<p class="logos-abstract">{{ post.abstract }}</p>{% endif %}
+        <div class="logos-links">
+          <span class="logos-date">{{ post.date | date: "%B %Y" }}</span>
+          &nbsp;·&nbsp; <a href="{{ post.url | relative_url }}">Read</a>
+        </div>
+      </div>
+    </div>
   </li>
 {% endfor %}
 </ul>
