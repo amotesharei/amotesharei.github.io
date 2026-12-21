@@ -9,10 +9,10 @@ _styles: >
   .logos-list { list-style: none; padding: 0; margin-top: 2.5rem; }
   .logos-item { padding: 1.6rem 0; border-top: 1px solid var(--global-divider-color); }
   .logos-item:last-child { border-bottom: 1px solid var(--global-divider-color); }
-  .logos-title { font-size: 1.3rem; font-weight: 700; margin: 0; line-height: 1.3; }
+  .logos-title { font-size: 1.3rem; font-weight: 700; margin: 0 0 0.9rem; line-height: 1.3; }
   .logos-title a { color: var(--global-text-color) !important; }
   .logos-title a:hover { color: var(--global-theme-color) !important; text-decoration: none; }
-  .logos-subtitle { font-style: italic; margin: 0.2rem 0 1rem; opacity: 0.85; }
+  .logos-subtitle { font-style: italic; margin: -0.7rem 0 1rem; opacity: 0.85; }
   .logos-row { display: flex; gap: 1.3rem; align-items: flex-start; }
   .logos-thumb { flex: 0 0 120px; }
   .logos-thumb img { width: 120px; height: auto; display: block; border: 1px solid var(--global-divider-color);
